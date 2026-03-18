@@ -1,0 +1,35 @@
+Category,Tool/Library,Priority Level,Learning Timeline,Description
+Programming Languages,Python,Essential,Month 1-2,Primary programming language for ML/AI
+Programming Languages,R,Intermediate,Month 6-8,Statistical computing language
+Programming Languages,SQL,Essential,Month 1-2,Database querying language
+Mathematical Tools,Linear Algebra,Essential,Month 2-3,Vector/matrix operations foundation
+Mathematical Tools,Calculus,Essential,Month 2-3,Optimization and derivatives
+Mathematical Tools,Statistics & Probability,Essential,Month 2-3,Data analysis foundation
+Data Science Libraries,NumPy,Essential,Month 3-4,Numerical computing library
+Data Science Libraries,Pandas,Essential,Month 3-4,Data manipulation and analysis
+Data Science Libraries,SciPy,Intermediate,Month 5-6,Scientific computing library
+Data Science Libraries,Matplotlib,Essential,Month 3-4,Basic plotting library
+Machine Learning Libraries,Scikit-learn,Essential,Month 4-6,General purpose ML library
+Machine Learning Libraries,XGBoost,Intermediate,Month 7-8,Gradient boosting framework
+Machine Learning Libraries,LightGBM,Intermediate,Month 7-8,Gradient boosting framework
+Deep Learning Frameworks,TensorFlow,Essential,Month 6-8,Google's deep learning framework
+Deep Learning Frameworks,PyTorch,Essential,Month 6-8,Facebook's deep learning framework
+Deep Learning Frameworks,Keras,Intermediate,Month 6-8,High-level neural network API
+Data Visualization,Seaborn,Intermediate,Month 4-5,Statistical data visualization
+Data Visualization,Plotly,Intermediate,Month 8-9,Interactive visualizations
+Data Visualization,Tableau,Advanced,Month 10-12,Business intelligence tool
+Big Data Tools,Apache Spark,Advanced,Month 9-12,Distributed computing framework
+Big Data Tools,Hadoop,Advanced,Month 9-12,Big data processing framework
+Big Data Tools,Databricks,Intermediate,Month 8-10,Cloud analytics platform
+Cloud Platforms,AWS,Intermediate,Month 10-12,Amazon cloud services
+Cloud Platforms,Google Cloud,Intermediate,Month 10-12,Google cloud services
+Cloud Platforms,Azure,Intermediate,Month 10-12,Microsoft cloud services
+Version Control,Git,Essential,Month 1,Version control system
+Development Environment,Jupyter Notebooks,Essential,Month 1,Interactive development environment
+Development Environment,Google Colab,Intermediate,Month 3-4,Cloud-based notebooks
+Deployment Tools,Docker,Intermediate,Month 10-12,Containerization platform
+Deployment Tools,Flask/FastAPI,Intermediate,Month 10-12,Web API frameworks
+Deployment Tools,Streamlit,Intermediate,Month 10-12,Interactive web apps
+Specialized Tools,Hugging Face,Advanced,Month 8-10,Pre-trained model hub
+Specialized Tools,OpenCV,Intermediate,Month 7-9,Computer vision library
+Specialized Tools,NLTK/spaCy,Intermediate,Month 7-9,Natural language processing
